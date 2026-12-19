@@ -1,0 +1,99 @@
+{
+  "passed": 6,
+  "cases": 6,
+  "results": [
+    {
+      "scenario": "reroute",
+      "passed": true,
+      "actual": {
+        "outcome": "recovered",
+        "product_id": "DEMO01690",
+        "total_paise": 84900,
+        "eta_days": 2,
+        "options": []
+      },
+      "differences": {}
+    },
+    {
+      "scenario": "stock",
+      "passed": true,
+      "actual": {
+        "outcome": "negotiation",
+        "product_id": null,
+        "total_paise": null,
+        "eta_days": null,
+        "options": [
+          {
+            "kind": "deadline",
+            "product_id": "DEMO01690",
+            "total_paise": 80000,
+            "eta_days": 5
+          }
+        ]
+      },
+      "differences": {}
+    },
+    {
+      "scenario": "price",
+      "passed": true,
+      "actual": {
+        "outcome": "negotiation",
+        "product_id": null,
+        "total_paise": null,
+        "eta_days": null,
+        "options": [
+          {
+            "kind": "budget",
+            "product_id": "DEMO00000",
+            "total_paise": 195000,
+            "eta_days": 5
+          }
+        ]
+      },
+      "differences": {}
+    },
+    {
+      "scenario": "delay",
+      "passed": true,
+      "actual": {
+        "outcome": "negotiation",
+        "product_id": null,
+        "total_paise": null,
+        "eta_days": null,
+        "options": [
+          {
+            "kind": "deadline",
+            "product_id": "DEMO05673",
+            "total_paise": 85000,
+            "eta_days": 9
+          }
+        ]
+      },
+      "differences": {}
+    },
+    {
+      "scenario": "prescription",
+      "passed": true,
+      "actual": {
+        "outcome": "blocked",
+        "product_id": null,
+        "total_paise": null,
+        "eta_days": null,
+        "options": []
+      },
+      "differences": {}
+    },
+    {
+      "scenario": "guard",
+      "passed": true,
+      "actual": {
+        "outcome": "blocked",
+        "product_id": null,
+        "total_paise": null,
+        "eta_days": null,
+        "options": []
+      },
+      "differences": {}
+    }
+  ]
+}

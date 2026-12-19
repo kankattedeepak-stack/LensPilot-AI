@@ -1,0 +1,3 @@
+product_id,product_name,brand_name,frame_shape,frame_type,frame_material,frame_color,frame_size,catalog_frame_width_mm,catalog_bridge_mm,catalog_lens_width_mm,catalog_temple_length_mm,lenskart_price,market_price,classification
+NEW-A,Harbour Aviator,Demo Studio,aviator,full rim,metal,gunmetal,wide,138,17,54,145,500.00,1600.00,eyeframe
+NEW-B,Slate Rectangle,Demo Studio,rectangle,full rim,acetate,black,wide,139,16,55,146,620.00,1800.00,eyeframe

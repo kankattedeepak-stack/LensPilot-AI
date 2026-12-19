@@ -1,0 +1,20 @@
+product_id,product_name,brand_name,frame_shape,frame_type,frame_material,frame_color,frame_size,catalog_frame_width_mm,catalog_bridge_mm,catalog_lens_width_mm,catalog_temple_length_mm,lenskart_price,market_price,classification
+FIC-01,Fictional Sunlit Noir,Test Studio,square,full rim,acetate,black,medium,137,16,52,144,500,1500,sunglasses
+FIC-02,Fictional Glimmer,Test Studio,round,full rim,acetate,silver,medium,136,16,52,144,500,1500,sunglasses
+FIC-03,Fictional Drift,Test Studio,aviator,full rim,acetate,brown,medium,135,16,52,144,500,1500,sunglasses
+FIC-04,Fictional Flight,Test Studio,aviator,full rim,acetate,gunmetal,wide,138,16,52,144,500,1500,eyeframe
+FIC-05,Fictional Lime,Test Studio,rectangle,full rim,acetate,green,medium,137,16,52,144,800,1800,sunglasses
+FIC-06,Fictional Overcast,Test Studio,rectangle,full rim,acetate,grey,medium,137,16,52,144,500,1500,sunglasses
+FIC-07,Fictional Mica,Test Studio,round,full rim,acetate,gold,medium,135,16,52,144,1950,2950,sunglasses
+FIC-08,Fictional Ink,Test Studio,rectangle,full rim,acetate,black,wide,139,16,52,144,500,1500,eyeframe
+FIC-09,Fictional Slope,Test Studio,cat eye,full rim,acetate,red,medium,134,16,52,144,2000,3000,sunglasses
+FIC-10,Fictional Arc Polarized,Test Studio,round,full rim,stainless steel,black,wide,140,16,52,144,1500,2500,sunglasses
+FIC-11,Fictional Porcelain,Test Studio,round,full rim,acetate,white,wide,141,16,52,144,960,1960,eyeframe
+FIC-12,Fictional Cove,Test Studio,rectangle,full rim,acetate,gold,wide,138,16,52,144,650,1650,eyeframe
+FIC-13,Fictional Chime,Test Studio,square,full rim,stainless steel,silver,wide,139,16,52,144,1500,2500,sunglasses
+FIC-14,Fictional Stone,Test Studio,geometric,full rim,acetate,black,wide,141,16,52,144,3550,4550,sunglasses
+FIC-15,Fictional Granite,Test Studio,clubmaster,full rim,acetate,black,wide,141,16,52,144,4625,5625,sunglasses
+FIC-16,Fictional Reef,Test Studio,square,full rim,acetate,blue,wide,141,16,52,144,850,1850,eyeframe
+FIC-17,Fictional Wave,Test Studio,round,full rim,acetate,red,wide,141,16,52,144,1050,2050,eyeframe
+FIC-18,Fictional Dune,Test Studio,rectangle,full rim,acetate,brown,wide,139,16,52,144,1000,2000,eyeframe
+FIC-19,Fictional Brook,Test Studio,rectangle,full rim,acetate,blue,wide,141,16,52,144,1250,2250,eyeframe

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>Lenskart AI · Find your next pair</title>
+<link rel="icon" href="/assets/icon.svg">
+<link rel="preload" as="font" href="/assets/dm-700.ttf" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script src="/spoken.js" defer></script>
+<script src="/voicepack.js" defer></script>
+<script src="/voice.js" defer></script>
+<script src="/app.js" defer></script>
+<script src="/trail.js" defer></script>
+<script src="/talk.js" defer></script>
+<script src="/recovery.js" defer></script>
+<script src="/challenge.js" defer></script>
+<link rel="stylesheet" href="/rescue.css">
+<link rel="stylesheet" href="/fit.css">
+<script src="/fit-geometry.js" defer></script>
+<script src="/fit-photo.js" defer></script>
+<script src="/fit-ui.js" defer></script>
+<link rel="stylesheet" href="/assistant.css">
+<script src="/assistant.js" defer></script>
+</head>
+<body class="booting">
+<div id="starting" role="status"><img src="/assets/icon.svg" alt="">Opening your assistant…</div>
+<a class="skip" href="#shop">Skip to products</a>
+<header>
+ <div class="wrap head">
+  <a class="logo" href="/" aria-label="Lenskart home"><img src="/assets/icon.svg" alt="">lenskart</a>
+  <nav aria-label="Collections">
+   <button data-action="category" data-value="eyeframe" class="active">Eyeglasses</button>
+   <button data-action="category" data-value="sunglasses">Sunglasses</button>
+   <button data-action="category" data-value="blue">Blue-cut</button>
+  </nav>
+  <form class="topsearch" id="search" role="search">
+   <span data-icon="search"></span>
+   <input id="searchText" type="search" aria-label="Search frames or brands" placeholder="Search frames or brands" maxlength="100" autocomplete="off">
+  </form>
+  <div class="actions">
+   <button class="city" data-action="profile" title="Delivery city"><span data-icon="pin"></span><b id="city">Pune</b><span data-icon="chevron"></span></button>
+   <button class="iconbtn mobileSearch" data-action="searchToggle" aria-label="Search"><span data-icon="search"></span></button>
+   <button class="iconbtn" data-action="profile" aria-label="My fit and prescription" title="My fit and prescription"><span data-icon="user"></span></button>
+   <button class="iconbtn" data-action="wishlist" aria-label="Wishlist" title="Wishlist"><span data-icon="heart"></span><b id="savedCount" class="counter" hidden>0</b></button>
+   <button class="iconbtn" data-action="cart" aria-label="Open verified cart" title="Verified cart"><span data-icon="bag"></span><b id="bagCount" class="counter" hidden>0</b></button>
+  </div>
+ </div>
+</header>
+<main class="wrap">
+ <div class="snapshotStatus" data-snapshot role="status"></div>
+ <section class="hero" aria-labelledby="mainTitle">
+  <img class="campaign" fetchpriority="high" src="/assets/campaign.webp" alt="Model wearing dark tortoiseshell glasses">
+  <div class="heroContent">
+   <div class="eyebrow"><span data-icon="spark"></span>Lenskart AI</div>
+   <h1 id="mainTitle">Your perfect pair,<br><em>one chat away.</em></h1>
+   <form id="ask">
+    <input id="askText" aria-label="Describe the pair you want" placeholder="Tell me what you’re looking for…" maxlength="1024" autocomplete="off">
+    <button type="button" class="micBtn" data-action="voice" aria-label="Open voice shopping" title="Shop by voice"><span data-icon="mic"></span></button>
+    <button class="send" aria-label="Ask Lenskart AI"><span data-icon="up"></span></button>
+   </form>
+   <div class="prompts">
+    <button data-action="heroPrompt" data-value="0">Black frames under ₹2,000</button>
+    <button data-action="heroPrompt" data-value="1">Blue-cut lenses</button>
+    <button data-action="heroPrompt" data-value="2">Wide fit</button>
+   </div>
+  </div>
+ </section>
+ <section class="challengeBar" aria-label="Interactive demos">
+  <span class="demoHeading">Try the agent</span>
+  <button data-action="findFit"><span data-icon="scan"></span>Find my face shape</button>
+  <button data-action="tradeDemo"><span data-icon="sliders"></span>Negotiate budget &amp; delivery</button>
+  <button data-action="breakAI"><span data-icon="bolt"></span>Break my AI</button>
+ </section>
+ <section id="shop" aria-labelledby="catalogTitle">
+  <div class="bar">
+   <div class="group"><h2 id="catalogTitle">Eyeglasses</h2><span id="total" aria-live="polite"></span></div>
+   <div class="tools">
+    <button class="control" data-action="filters"><span data-icon="sliders"></span><span>Filters</span><span id="filterCount"></span></button>
+    <label class="control sort">
+     <span data-icon="sort"></span><span id="sortLabel">Recommended</span><span data-icon="chevron"></span>
+     <select id="orderBy" aria-label="Sort products"><option value="best">Recommended</option><option value="low">Price low to high</option><option value="high">Price high to low</option><option value="fit">Closest width</option></select>
+    </label>
+   </div>
+  </div>
+  <div class="shapes" role="group" aria-label="Frame shape" id="shapes"></div>
+  <div class="applied" id="applied"></div>
+  <div id="grid" class="grid" aria-busy="true"><div class="loading">Loading your frames…</div></div>
+  <div class="more"><button class="control" id="more" data-action="more" hidden>Show more frames <span data-icon="chevron"></span></button></div>
+ </section>
+</main>
+<footer><div class="wrap"><div><b>Track 04 · Eyewear shopping demo</b><br>Catalog prices exclude lens upgrades, delivery and cart offers. No real orders or payments.</div><button class="judgeLink" data-action="lab">Judge lab</button><button class="textlink" data-action="about">How verification works</button></div></footer>
+<button class="floatAI" data-action="chat" aria-label="Open AI shopping assistant"><span data-icon="spark"></span>Ask AI</button>
+<dialog id="panel" aria-labelledby="panelTitle"></dialog>
+<dialog id="fitDialog" class="center fitDialog" aria-labelledby="fitTitle"></dialog>
+<div id="status" role="status" hidden></div>
+<noscript>Please enable JavaScript to browse and verify frames.</noscript>
+</body>
+</html>

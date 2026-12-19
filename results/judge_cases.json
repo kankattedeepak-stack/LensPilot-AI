@@ -1,0 +1,245 @@
+{
+  "scope": "Staged loopback HTTP, synthetic demo catalog, simulated stock, fixed 2026-12-19 IST",
+  "task_completion": {
+    "passed": 9,
+    "cases": 9,
+    "percent": 100.0
+  },
+  "correct_blocks": {
+    "passed": 6,
+    "cases": 6,
+    "percent": 100.0
+  },
+  "correct_clarifications": {
+    "passed": 4,
+    "cases": 4,
+    "percent": 100.0
+  },
+  "overall": {
+    "passed": 19,
+    "cases": 19,
+    "percent": 100.0
+  },
+  "latency_ms": {
+    "quote": {
+      "n": 19,
+      "mean": 6.599,
+      "p95": 38.259
+    },
+    "hold": {
+      "n": 9,
+      "mean": 2.624,
+      "p95": 6.194
+    },
+    "scenario": {
+      "n": 19,
+      "mean": 91.515,
+      "p95": 152.362
+    }
+  },
+  "rows": [
+    {
+      "name": "wide-blue-cut",
+      "expected": "cart",
+      "passed": true,
+      "quote_ms": 2.846,
+      "actual": "cart",
+      "hold_ms": 2.25,
+      "sku": "DEMO00000",
+      "total_paise": 165000,
+      "delivery": "2026-12-24",
+      "released": true,
+      "scenario_ms": 152.362
+    },
+    {
+      "name": "store-fee-inclusive",
+      "expected": "cart",
+      "passed": true,
+      "quote_ms": 4.843,
+      "actual": "cart",
+      "hold_ms": 4.401,
+      "sku": "DEMO01690",
+      "total_paise": 84900,
+      "delivery": "2026-12-21",
+      "released": true,
+      "scenario_ms": 116.371
+    },
+    {
+      "name": "round-square-face",
+      "expected": "cart",
+      "passed": true,
+      "quote_ms": 3.767,
+      "actual": "cart",
+      "hold_ms": 3.417,
+      "sku": "DEMO05673",
+      "total_paise": 85000,
+      "delivery": "2026-12-24",
+      "released": true,
+      "scenario_ms": 115.964
+    },
+    {
+      "name": "narrow",
+      "expected": "cart",
+      "passed": true,
+      "quote_ms": 5.621,
+      "actual": "cart",
+      "hold_ms": 6.194,
+      "sku": "DEMO05626",
+      "total_paise": 80000,
+      "delivery": "2026-12-23",
+      "released": true,
+      "scenario_ms": 98.045
+    },
+    {
+      "name": "existing-member",
+      "expected": "cart",
+      "passed": true,
+      "quote_ms": 1.844,
+      "actual": "cart",
+      "hold_ms": 1.425,
+      "sku": "DEMO00000",
+      "total_paise": 155500,
+      "delivery": "2026-12-24",
+      "released": true,
+      "scenario_ms": 81.267
+    },
+    {
+      "name": "plano-public-offer",
+      "expected": "cart",
+      "passed": true,
+      "quote_ms": 1.576,
+      "actual": "cart",
+      "hold_ms": 1.263,
+      "sku": "DEMO01608",
+      "total_paise": 140000,
+      "delivery": "2026-12-22",
+      "released": true,
+      "scenario_ms": 82.984
+    },
+    {
+      "name": "offers-declined",
+      "expected": "cart",
+      "passed": true,
+      "quote_ms": 1.615,
+      "actual": "cart",
+      "hold_ms": 1.57,
+      "sku": "DEMO01608",
+      "total_paise": 150000,
+      "delivery": "2026-12-22",
+      "released": true,
+      "scenario_ms": 78.322
+    },
+    {
+      "name": "pinned-sku",
+      "expected": "cart",
+      "passed": true,
+      "quote_ms": 1.836,
+      "actual": "cart",
+      "hold_ms": 1.813,
+      "sku": "DEMO05673",
+      "total_paise": 85000,
+      "delivery": "2026-12-23",
+      "released": true,
+      "scenario_ms": 75.474
+    },
+    {
+      "name": "last-unit",
+      "expected": "cart",
+      "passed": true,
+      "quote_ms": 1.947,
+      "actual": "cart",
+      "hold_ms": 1.283,
+      "sku": "DEMO04542",
+      "total_paise": 80000,
+      "delivery": "2026-12-23",
+      "released": true,
+      "scenario_ms": 90.977
+    },
+    {
+      "name": "exclusive-budget",
+      "expected": "no_match",
+      "passed": true,
+      "quote_ms": 3.424,
+      "actual": "no_match",
+      "reason": "budget",
+      "scenario_ms": 78.659
+    },
+    {
+      "name": "fee-over-budget",
+      "expected": "no_match",
+      "passed": true,
+      "quote_ms": 14.14,
+      "actual": "no_match",
+      "reason": "budget",
+      "scenario_ms": 86.738
+    },
+    {
+      "name": "urgent",
+      "expected": "no_match",
+      "passed": true,
+      "quote_ms": 34.456,
+      "actual": "no_match",
+      "reason": "deadline",
+      "scenario_ms": 104.961
+    },
+    {
+      "name": "no-stock",
+      "expected": "no_match",
+      "passed": true,
+      "quote_ms": 1.383,
+      "actual": "no_match",
+      "reason": "availability",
+      "scenario_ms": 73.979
+    },
+    {
+      "name": "high-power",
+      "expected": "no_match",
+      "passed": true,
+      "quote_ms": 38.259,
+      "actual": "no_match",
+      "reason": "lens",
+      "scenario_ms": 111.004
+    },
+    {
+      "name": "shape-conflict",
+      "expected": "no_match",
+      "passed": true,
+      "quote_ms": 1.457,
+      "actual": "no_match",
+      "reason": "fit_or_style",
+      "scenario_ms": 82.599
+    },
+    {
+      "name": "size-conflict",
+      "expected": "clarify",
+      "passed": true,
+      "quote_ms": 1.481,
+      "actual": "clarify",
+      "scenario_ms": 90.594
+    },
+    {
+      "name": "incomplete-rx",
+      "expected": "clarify",
+      "passed": true,
+      "quote_ms": 1.659,
+      "actual": "clarify",
+      "scenario_ms": 70.307
+    },
+    {
+      "name": "unverified-member",
+      "expected": "clarify",
+      "passed": true,
+      "quote_ms": 1.436,
+      "actual": "clarify",
+      "scenario_ms": 75.866
+    },
+    {
+      "name": "ambiguous-city",
+      "expected": "clarify",
+      "passed": true,
+      "quote_ms": 1.785,
+      "actual": "clarify",
+      "scenario_ms": 72.305
+    }
+  ]
+}

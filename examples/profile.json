@@ -1,0 +1,20 @@
+{
+  "width_mm": 139,
+  "face_shape": "oval",
+  "member": false,
+  "lens_kind": "single_vision",
+  "rx": {
+    "right": {
+      "sph": -2,
+      "cyl": -1,
+      "axis": 90
+    },
+    "left": {
+      "sph": -1.5,
+      "cyl": 0,
+      "axis": null
+    },
+    "pd_mm": 63,
+    "astigmatism": true
+  }
+}

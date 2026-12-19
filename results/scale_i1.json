@@ -1,0 +1,129 @@
+{
+  "scope": "One loopback HTTP journey, generated catalog, simulated fulfilment",
+  "ok": true,
+  "checked": 4,
+  "violations": 0,
+  "steps": [
+    {
+      "tool": "GET /api/state",
+      "input": "catalog",
+      "result": "ok",
+      "ms": 116.5747,
+      "cpu_ms": 116.2129,
+      "estimated_inr": 0.00012912543444444454
+    },
+    {
+      "tool": "POST /api/profile",
+      "input": "fictional_profile",
+      "result": "ok",
+      "ms": 1.55,
+      "cpu_ms": 0.6507,
+      "estimated_inr": 7.229611111111053e-07
+    },
+    {
+      "tool": "POST /api/assistant",
+      "input": "filter",
+      "result": "ask",
+      "ms": 35.8673,
+      "cpu_ms": 36.0534,
+      "estimated_inr": 4.005928333333328e-05
+    },
+    {
+      "tool": "POST /api/assistant",
+      "input": "lens",
+      "result": "ask",
+      "ms": 2.1244,
+      "cpu_ms": 2.0804,
+      "estimated_inr": 2.311604444444399e-06
+    },
+    {
+      "tool": "POST /api/assistant",
+      "input": "fit",
+      "result": "matches",
+      "ms": 2.1507,
+      "cpu_ms": 2.2594,
+      "estimated_inr": 2.5104466666666287e-06
+    },
+    {
+      "tool": "POST /api/assistant",
+      "input": "select_first",
+      "result": "cart",
+      "ms": 3.5012,
+      "cpu_ms": 3.4696,
+      "estimated_inr": 3.855149999999968e-06
+    },
+    {
+      "tool": "GET /api/cart",
+      "input": "before_approval",
+      "result": "ok",
+      "ms": 0.8183,
+      "cpu_ms": 0.9241,
+      "estimated_inr": 1.0267477777777442e-06
+    },
+    {
+      "tool": "POST /api/cart",
+      "input": "approve",
+      "result": "ok",
+      "ms": 1.7909,
+      "cpu_ms": 1.7162,
+      "estimated_inr": 1.9068600000000164e-06
+    },
+    {
+      "tool": "GET /api/cart",
+      "input": "readback",
+      "result": "ok",
+      "ms": 0.8598,
+      "cpu_ms": 0.5158,
+      "estimated_inr": 5.731011111110974e-07
+    },
+    {
+      "tool": "GET /api/evidence",
+      "input": "independent_review",
+      "result": "ok",
+      "ms": 0.9683,
+      "cpu_ms": 1.0167,
+      "estimated_inr": 1.1297044444443422e-06
+    },
+    {
+      "tool": "DELETE /api/cart",
+      "input": "release",
+      "result": "ok",
+      "ms": 1.0843,
+      "cpu_ms": 0.6076,
+      "estimated_inr": 6.750588888889316e-07
+    },
+    {
+      "tool": "GET /api/cart",
+      "input": "after_release",
+      "result": "ok",
+      "ms": 0.9627,
+      "cpu_ms": 0.9554,
+      "estimated_inr": 1.0615033333333863e-06
+    }
+  ],
+  "cpu_inr_per_hour": 4.0,
+  "csv_sha256": "f41ba1df547f9a9796558767c7214a1eff697b1e156fa68c69ac079173ed0897",
+  "load_ms": 510.091,
+  "products": 10000,
+  "stock_rows": 20000,
+  "sku": "A-FRESH-10000",
+  "frame_paise": 65125,
+  "total_paise": 135125,
+  "delivery_date": "2026-12-24",
+  "node": "WH-01",
+  "review": {
+    "source": true,
+    "intent": true,
+    "fit": true,
+    "lens": true,
+    "stock": true,
+    "delivery": true,
+    "pricing": true,
+    "budget": true
+  },
+  "released": true,
+  "peak_http_ms": 116.5747,
+  "estimated_cpu_inr_per_correct_cart": 0.00018495785555555544,
+  "api_inr": 0,
+  "model_calls": 0
+}

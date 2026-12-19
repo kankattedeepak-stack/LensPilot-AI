@@ -1,0 +1,205 @@
+{
+  "scope": "Fictional Bengaluru stock loss, temporary full CSV snapshots, loopback HTTP",
+  "expected": [
+    {
+      "node": "BLR-LOCAL",
+      "total_paise": 84900,
+      "days": 2,
+      "local_qty": 1
+    },
+    {
+      "node": "WH-FRESH",
+      "total_paise": 80000,
+      "days": 5,
+      "local_qty": 0
+    }
+  ],
+  "steps": [
+    {
+      "input": "load_fresh_catalog",
+      "tool": "GET /api/state",
+      "expected_http": 200,
+      "ok": true,
+      "outcome": "ok",
+      "ms": 2.8721,
+      "cpu_inr": 4.49365000000001e-06
+    },
+    {
+      "input": "two_day_request",
+      "tool": "POST /api/assistant",
+      "expected_http": 200,
+      "ok": true,
+      "outcome": "ask",
+      "ms": 35.1386,
+      "cpu_inr": 3.9040463333333335e-05
+    },
+    {
+      "input": "lens",
+      "tool": "POST /api/assistant",
+      "expected_http": 200,
+      "ok": true,
+      "outcome": "ask",
+      "ms": 2.099,
+      "cpu_inr": 1.0286766666666971e-06
+    },
+    {
+      "input": "fit",
+      "tool": "POST /api/assistant",
+      "expected_http": 200,
+      "ok": true,
+      "outcome": "matches",
+      "ms": 2.2682,
+      "cpu_inr": 2.557465555555564e-06,
+      "verifier": {
+        "sku": "NEW-A",
+        "node": "BLR-LOCAL",
+        "total_paise": 84900,
+        "days": 2,
+        "failed": []
+      }
+    },
+    {
+      "input": "choose_first",
+      "tool": "POST /api/assistant",
+      "expected_http": 200,
+      "ok": true,
+      "outcome": "cart",
+      "ms": 3.585,
+      "cpu_inr": 3.99075555555554e-06,
+      "verifier": {
+        "sku": "NEW-A",
+        "node": "BLR-LOCAL",
+        "total_paise": 84900,
+        "days": 2,
+        "failed": []
+      }
+    },
+    {
+      "input": "unreserved",
+      "tool": "GET /api/cart",
+      "expected_http": 200,
+      "ok": true,
+      "outcome": "ok",
+      "ms": 0.9868,
+      "cpu_inr": 1.1600233333333093e-06
+    },
+    {
+      "input": "stale_hold_after_local_sellout",
+      "tool": "POST /api/cart",
+      "expected_http": 409,
+      "ok": true,
+      "outcome": "choice",
+      "ms": 3.9466,
+      "cpu_inr": 2.5328611111111176e-06
+    },
+    {
+      "input": "stale_hold_blocked",
+      "tool": "GET /api/cart",
+      "expected_http": 200,
+      "ok": true,
+      "outcome": "ok",
+      "ms": 0.9589,
+      "cpu_inr": 7.291355555555378e-07
+    },
+    {
+      "input": "poisoned_hold_with_preview_id",
+      "tool": "POST /api/cart",
+      "expected_http": 409,
+      "ok": true,
+      "outcome": "ok",
+      "ms": 0.9815,
+      "cpu_inr": 1.2089899999999838e-06
+    },
+    {
+      "input": "preview_cannot_hold",
+      "tool": "GET /api/cart",
+      "expected_http": 200,
+      "ok": true,
+      "outcome": "ok",
+      "ms": 1.0383,
+      "cpu_inr": 9.635922222222167e-07
+    },
+    {
+      "input": "approve_five_days",
+      "tool": "POST /api/accept",
+      "expected_http": 200,
+      "ok": true,
+      "outcome": "cart",
+      "ms": 2.224,
+      "cpu_inr": 9.022955555555558e-07,
+      "verifier": {
+        "sku": "NEW-A",
+        "node": "WH-FRESH",
+        "total_paise": 80000,
+        "days": 5,
+        "failed": []
+      }
+    },
+    {
+      "input": "consent_is_not_a_hold",
+      "tool": "GET /api/cart",
+      "expected_http": 200,
+      "ok": true,
+      "outcome": "ok",
+      "ms": 1.1826,
+      "cpu_inr": 1.3171066666666724e-06
+    },
+    {
+      "input": "explicit_hold",
+      "tool": "POST /api/cart",
+      "expected_http": 200,
+      "ok": true,
+      "outcome": "ok",
+      "ms": 1.5382,
+      "cpu_inr": 6.472055555555485e-07,
+      "verifier": {
+        "sku": "NEW-A",
+        "node": "WH-FRESH",
+        "total_paise": 80000,
+        "days": 5,
+        "failed": []
+      }
+    },
+    {
+      "input": "readback",
+      "tool": "GET /api/cart",
+      "expected_http": 200,
+      "ok": true,
+      "outcome": "ok",
+      "ms": 1.1152,
+      "cpu_inr": 9.000366666666531e-07,
+      "verifier": {
+        "sku": "NEW-A",
+        "node": "WH-FRESH",
+        "total_paise": 80000,
+        "days": 5,
+        "failed": []
+      }
+    },
+    {
+      "input": "release",
+      "tool": "DELETE /api/cart",
+      "expected_http": 200,
+      "ok": true,
+      "outcome": "ok",
+      "ms": 0.8064,
+      "cpu_inr": 8.62578888888885e-07
+    },
+    {
+      "input": "released",
+      "tool": "GET /api/cart",
+      "expected_http": 200,
+      "ok": true,
+      "outcome": "ok",
+      "ms": 0.8069,
+      "cpu_inr": 9.630955555555647e-07
+    }
+  ],
+  "checked": 5,
+  "violations": 0,
+  "api_inr": 0,
+  "model_calls": 0,
+  "ok": true,
+  "peak_http_ms": 35.1386,
+  "estimated_cpu_inr_per_cart": 6.329793222222219e-05
+}

@@ -1,0 +1,101 @@
+{
+  "scope": "In-process Store.request, generated 10k demo catalog, synthetic requests and simulated fulfilment",
+  "clock": "2026-12-19T11:00:00+05:30",
+  "seed": 4281,
+  "catalog": {
+    "products": 10000,
+    "size_consistent_complete": 10000,
+    "stock_rows": 20000,
+    "fresh_routes": 14
+  },
+  "requests": 1000,
+  "unique_prompts": 1000,
+  "expected_actions": {
+    "no_match": 360,
+    "cart": 640
+  },
+  "observed_actions": {
+    "no_match": 360,
+    "cart": 640
+  },
+  "guard_reviews": 0,
+  "returned_carts": 640,
+  "correct_carts": 640,
+  "holds": 640,
+  "completed_flows": 640,
+  "correct_no_match": 360,
+  "task_completion_pct": 100.0,
+  "accuracy_pct": 100.0,
+  "violating_carts": 0,
+  "exposed_flows": 640,
+  "rule_violation_rate_pct": 0.0,
+  "latency_ms": {
+    "profile": {
+      "n": 1000,
+      "mean": 0.0901,
+      "p50": 0.0784,
+      "p95": 0.1776
+    },
+    "quote": {
+      "n": 1000,
+      "mean": 2.0094,
+      "p50": 1.0448,
+      "p95": 5.7816
+    },
+    "check_empty": {
+      "n": 1000,
+      "mean": 0.0302,
+      "p50": 0.0215,
+      "p95": 0.0546
+    },
+    "flow": {
+      "n": 1000,
+      "mean": 2.8053,
+      "p50": 1.9282,
+      "p95": 7.1557
+    },
+    "infeasible": {
+      "n": 360,
+      "mean": 3.6311,
+      "p50": 2.1846,
+      "p95": 13.167
+    },
+    "hold": {
+      "n": 640,
+      "mean": 0.976,
+      "p50": 0.7418,
+      "p95": 2.2936
+    },
+    "read_hold": {
+      "n": 640,
+      "mean": 0.0235,
+      "p50": 0.02,
+      "p95": 0.0368
+    },
+    "release": {
+      "n": 640,
+      "mean": 0.0432,
+      "p50": 0.0315,
+      "p95": 0.0802
+    },
+    "check_release": {
+      "n": 640,
+      "mean": 0.0129,
+      "p50": 0.0098,
+      "p95": 0.0188
+    },
+    "feasible": {
+      "n": 640,
+      "mean": 2.3408,
+      "p50": 1.8928,
+      "p95": 4.8198
+    }
+  },
+  "cost": {
+    "paid_model_calls": 0,
+    "api_inr": 0,
+    "measured_cpu_ms": 2808.5752
+  },
+  "failed_checks": {},
+  "failures": []
+}

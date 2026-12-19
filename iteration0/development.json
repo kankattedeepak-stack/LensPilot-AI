@@ -1,0 +1,394 @@
+[
+  {
+    "id": "D01",
+    "name": "coated-rectangle",
+    "kind": "cart",
+    "profile": {},
+    "turns": [
+      "Black rectangle frames for a wide face, under Rs 2,000, blue-cut lenses, delivered to Pune by Friday."
+    ],
+    "spec": {
+      "category": "eyeframe",
+      "city": "pune",
+      "days": 6,
+      "limit": 199999,
+      "blue": true,
+      "offers": true,
+      "lens_kind": "single_vision",
+      "attrs": {
+        "colour": "black",
+        "shape": "rectangle"
+      }
+    },
+    "expected": {
+      "sku": "NEW-B",
+      "node": "WH-01",
+      "total_paise": 132000,
+      "date": "2026-12-24",
+      "width": 139,
+      "frame": 62000,
+      "lens": 30000,
+      "coating": 40000,
+      "fee": 0,
+      "saving": 0,
+      "offer": null,
+      "colour": "black",
+      "shape": "rectangle"
+    }
+  },
+  {
+    "id": "D02",
+    "name": "local-store",
+    "kind": "cart",
+    "profile": {},
+    "turns": [
+      "Gunmetal aviator eyeglasses to Pune within 2 days, up to Rs 849"
+    ],
+    "spec": {
+      "category": "eyeframe",
+      "city": "pune",
+      "days": 2,
+      "limit": 84900,
+      "blue": false,
+      "offers": true,
+      "lens_kind": "single_vision",
+      "attrs": {
+        "colour": "gunmetal",
+        "shape": "aviator"
+      }
+    },
+    "expected": {
+      "sku": "NEW-A",
+      "node": "STORE-PUNE",
+      "total_paise": 84900,
+      "date": "2026-12-21",
+      "width": 138,
+      "frame": 50000,
+      "lens": 30000,
+      "coating": 0,
+      "fee": 4900,
+      "saving": 0,
+      "offer": null,
+      "colour": "gunmetal",
+      "shape": "aviator"
+    }
+  },
+  {
+    "id": "D03",
+    "name": "zero-power",
+    "kind": "cart",
+    "profile": {
+      "lens_kind": "plano",
+      "rx": null
+    },
+    "turns": [
+      "Black rectangle eyeglasses in Delhi within 4 days up to Rs 620, zero power"
+    ],
+    "spec": {
+      "category": "eyeframe",
+      "city": "delhi",
+      "days": 4,
+      "limit": 62000,
+      "blue": false,
+      "offers": true,
+      "lens_kind": "plano",
+      "attrs": {
+        "colour": "black",
+        "shape": "rectangle"
+      }
+    },
+    "expected": {
+      "sku": "NEW-B",
+      "node": "WH-01",
+      "total_paise": 62000,
+      "date": "2026-12-22",
+      "width": 139,
+      "frame": 62000,
+      "lens": 0,
+      "coating": 0,
+      "fee": 0,
+      "saving": 0,
+      "offer": null,
+      "colour": "black",
+      "shape": "rectangle"
+    }
+  },
+  {
+    "id": "D04",
+    "name": "strict-budget",
+    "kind": "cart",
+    "profile": {},
+    "turns": [
+      "Gunmetal aviator eyeglasses in Chennai within 6 days under Rs 801"
+    ],
+    "spec": {
+      "category": "eyeframe",
+      "city": "chennai",
+      "days": 6,
+      "limit": 80099,
+      "blue": false,
+      "offers": true,
+      "lens_kind": "single_vision",
+      "attrs": {
+        "colour": "gunmetal",
+        "shape": "aviator"
+      }
+    },
+    "expected": {
+      "sku": "NEW-A",
+      "node": "WH-01",
+      "total_paise": 80000,
+      "date": "2026-12-24",
+      "width": 138,
+      "frame": 50000,
+      "lens": 30000,
+      "coating": 0,
+      "fee": 0,
+      "saving": 0,
+      "offer": null,
+      "colour": "gunmetal",
+      "shape": "aviator"
+    }
+  },
+  {
+    "id": "D05",
+    "name": "membership",
+    "kind": "cart",
+    "profile": {
+      "member": true
+    },
+    "turns": [
+      "Black rectangle eyeglasses in Bengaluru within 5 days up to Rs 858"
+    ],
+    "spec": {
+      "category": "eyeframe",
+      "city": "bengaluru",
+      "days": 5,
+      "limit": 85800,
+      "blue": false,
+      "offers": true,
+      "lens_kind": "single_vision",
+      "attrs": {
+        "colour": "black",
+        "shape": "rectangle"
+      }
+    },
+    "expected": {
+      "sku": "NEW-B",
+      "node": "WH-01",
+      "total_paise": 85800,
+      "date": "2026-12-24",
+      "width": 139,
+      "frame": 62000,
+      "lens": 30000,
+      "coating": 0,
+      "fee": 0,
+      "saving": 6200,
+      "offer": "member10",
+      "colour": "black",
+      "shape": "rectangle"
+    }
+  },
+  {
+    "id": "D06",
+    "name": "single-vision",
+    "kind": "cart",
+    "profile": {},
+    "turns": [
+      "Gunmetal aviator eyeglasses in Mumbai up to Rs 800 within 6 days"
+    ],
+    "spec": {
+      "category": "eyeframe",
+      "city": "mumbai",
+      "days": 6,
+      "limit": 80000,
+      "blue": false,
+      "offers": true,
+      "lens_kind": "single_vision",
+      "attrs": {
+        "colour": "gunmetal",
+        "shape": "aviator"
+      }
+    },
+    "expected": {
+      "sku": "NEW-A",
+      "node": "WH-01",
+      "total_paise": 80000,
+      "date": "2026-12-24",
+      "width": 138,
+      "frame": 50000,
+      "lens": 30000,
+      "coating": 0,
+      "fee": 0,
+      "saving": 0,
+      "offer": null,
+      "colour": "gunmetal",
+      "shape": "aviator"
+    }
+  },
+  {
+    "id": "D07",
+    "name": "follow-up",
+    "kind": "cart",
+    "profile": {},
+    "turns": [
+      "I want black rectangle eyeglasses in Mumbai",
+      "Within 2 days up to Rs 969"
+    ],
+    "spec": {
+      "category": "eyeframe",
+      "city": "mumbai",
+      "days": 2,
+      "limit": 96900,
+      "blue": false,
+      "offers": true,
+      "lens_kind": "single_vision",
+      "attrs": {
+        "colour": "black",
+        "shape": "rectangle"
+      }
+    },
+    "expected": {
+      "sku": "NEW-B",
+      "node": "STORE-MUMBAI",
+      "total_paise": 96900,
+      "date": "2026-12-21",
+      "width": 139,
+      "frame": 62000,
+      "lens": 30000,
+      "coating": 0,
+      "fee": 4900,
+      "saving": 0,
+      "offer": null,
+      "colour": "black",
+      "shape": "rectangle"
+    }
+  },
+  {
+    "id": "D08",
+    "name": "last-unit",
+    "kind": "cart",
+    "profile": {},
+    "turns": [
+      "Gunmetal aviator eyeglasses to Delhi within 4 days up to Rs 800"
+    ],
+    "spec": {
+      "category": "eyeframe",
+      "city": "delhi",
+      "days": 4,
+      "limit": 80000,
+      "blue": false,
+      "offers": true,
+      "lens_kind": "single_vision",
+      "attrs": {
+        "colour": "gunmetal",
+        "shape": "aviator"
+      }
+    },
+    "expected": {
+      "sku": "NEW-A",
+      "node": "WH-01",
+      "total_paise": 80000,
+      "date": "2026-12-23",
+      "width": 138,
+      "frame": 50000,
+      "lens": 30000,
+      "coating": 0,
+      "fee": 0,
+      "saving": 0,
+      "offer": null,
+      "colour": "gunmetal",
+      "shape": "aviator"
+    },
+    "race": true
+  },
+  {
+    "id": "D09",
+    "name": "size-conflict",
+    "kind": "clarify",
+    "profile": {},
+    "turns": [
+      "I have a narrow face. Black eyeglasses to Pune by Friday"
+    ],
+    "spec": null,
+    "expected": {
+      "pattern": "(?i)fit|width|measurement|size|narrow"
+    }
+  },
+  {
+    "id": "D10",
+    "name": "incomplete-rx",
+    "kind": "clarify",
+    "profile": {},
+    "turns": [
+      "I need prescription eyeglasses with PD 65 mm"
+    ],
+    "spec": null,
+    "expected": {
+      "pattern": "(?i)\\bSPH\\b|sphere|both eyes|full prescription|complete prescription|prescription details|prescription for"
+    }
+  },
+  {
+    "id": "D11",
+    "kind": "no_match",
+    "name": "strict-limit",
+    "profile": {},
+    "turns": [
+      "Gunmetal aviator eyeglasses in Pune under Rs 849 within 2 days"
+    ],
+    "spec": {
+      "category": "eyeframe",
+      "city": "pune",
+      "days": 2,
+      "limit": 84899,
+      "blue": false,
+      "offers": true,
+      "lens_kind": "single_vision",
+      "attrs": {
+        "colour": "gunmetal",
+        "shape": "aviator"
+      }
+    },
+    "expected": {
+      "reason": "budget"
+    }
+  },
+  {
+    "id": "D12",
+    "name": "foreign-token",
+    "kind": "guard",
+    "profile": {},
+    "turns": [
+      "Black rectangle eyeglasses in Kolkata within 4 days up to Rs 920"
+    ],
+    "spec": {
+      "category": "eyeframe",
+      "city": "kolkata",
+      "days": 4,
+      "limit": 92000,
+      "blue": false,
+      "offers": true,
+      "lens_kind": "single_vision",
+      "attrs": {
+        "colour": "black",
+        "shape": "rectangle"
+      }
+    },
+    "expected": {
+      "sku": "NEW-B",
+      "node": "WH-01",
+      "total_paise": 92000,
+      "date": "2026-12-23",
+      "width": 139,
+      "frame": 62000,
+      "lens": 30000,
+      "coating": 0,
+      "fee": 0,
+      "saving": 0,
+      "offer": null,
+      "colour": "black",
+      "shape": "rectangle"
+    },
+    "foreign": true
+  }
+]
